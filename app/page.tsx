@@ -3,6 +3,8 @@ import { Fraunces, DM_Sans } from "next/font/google";
 const titre = Fraunces({ subsets: ["latin"], display: "swap" });
 const texte = DM_Sans({ subsets: ["latin"], display: "swap" });
 
+const LIEN_PAIEMENT = "https://buy.stripe.com/test_28E8wO9pnfo4fvxd7l1RC00";
+
 export default function Home() {
   return (
     <main className={texte.className}>
@@ -57,7 +59,7 @@ export default function Home() {
       <p className="prix">25 € par mois. Sans engagement.</p>
 
       <div className="barre">
-        <a className="bouton" href="#">Faire revenir mes clients</a>
+        <a className="bouton" href={LIEN_PAIEMENT}>Faire revenir mes clients</a>
       </div>
     </main>
   );
